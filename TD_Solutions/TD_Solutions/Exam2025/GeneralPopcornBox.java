@@ -1,8 +1,6 @@
 
 package Exam2025;
 
-import Exam2025.NegativePriceExceptions.InvalidSizeException;
-
 public abstract class GeneralPopcornBox {
     protected char size;
     protected double price;
