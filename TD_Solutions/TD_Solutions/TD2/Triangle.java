@@ -1,7 +1,3 @@
-/**
- * TD2 - Exercise 2 : class Triangle
- * A triangle defined by 3 vertices of type Point.
- */
 public class Triangle {
 
     /** Tolerance used when comparing side lengths (double values). */
